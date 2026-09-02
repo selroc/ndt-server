@@ -7,7 +7,7 @@ require (
 	github.com/gocarina/gocsv v0.0.0-20201208093247-67c824bc04d4 // indirect
 	github.com/google/uuid v1.2.0
 	github.com/gorilla/handlers v1.5.1
-	github.com/gorilla/websocket v1.4.2
+	github.com/gorilla/websocket v1.5.3
 	github.com/justinas/alice v1.2.0 // indirect
 	github.com/m-lab/access v0.0.9
 	github.com/m-lab/go v0.1.44
